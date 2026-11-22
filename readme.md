@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="media/banner.png" alt="Profile Banner" />
+</div>
+
 <h1 align="center">About</h1>
 
 <p align="center">
