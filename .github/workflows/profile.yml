@@ -29,7 +29,7 @@ jobs:
           path: media/stats.svg
 
       - name: Generate streak stats
-        uses: DenverCoder1/github-readme-streak-stats@v1.7.0
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=${{ github.repository_owner }}&theme=vue
           path: media/streak.svg
