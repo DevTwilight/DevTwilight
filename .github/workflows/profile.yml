@@ -21,21 +21,21 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Generate GitHub Stats
+      - name: Update GitHub Stats
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&theme=vue&show_icons=true&hide=stars&show=prs_merged&hide_rank=true
           path: media/stats.svg
 
-      - name: Generate streak stats
+      - name: Update streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=${{ github.repository_owner }}&theme=vue
           path: media/streak.svg
 
-      - name: Generate GitHub Activity Graph
-        uses: maurodesouza/github-readme-activity-graph-action@9b38b03cac7ffb9f093a82f0ea9c634d5df62297
+      - name: Update GitHub Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: ${{ github.repository_owner }}
           options: theme=github-light
